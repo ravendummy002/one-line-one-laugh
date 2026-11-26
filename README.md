@@ -12,7 +12,7 @@ One line, one laugh: I told my computer a UDP joke. It didn't get it. I told it 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (102 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (107 characters, one line, deterministic).
 
 ---
 
